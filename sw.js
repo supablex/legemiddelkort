@@ -1,5 +1,5 @@
 // Nett først (korte ventetider), lagret kopi når nettet er borte.
-const CACHE = "legemiddelkort-v2";
+const CACHE = "legemiddelkort-v3";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => {
